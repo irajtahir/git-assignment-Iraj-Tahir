@@ -1,2 +1,2 @@
-Name: Your Name
-Short intro: I am learning Git.
+Name: Iraj Tahir 
+Short intro: I am learning Git
